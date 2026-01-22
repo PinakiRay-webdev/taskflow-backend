@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "amqplib": "^0.10.9",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.11"
+  },
+  "name": "notification_service",
+  "version": "1.0.0",
+  "description": "This is the backend for notification service",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "notification": "nodemon server.js"
+  },
+  "author": "pinaki sankar ray",
+  "license": "ISC"
+}

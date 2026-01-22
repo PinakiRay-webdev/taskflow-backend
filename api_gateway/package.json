@@ -1,0 +1,18 @@
+{
+  "name": "api_gateway",
+  "version": "1.0.0",
+  "description": "This is the api gateway for our backend app",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "gateway": "nodemon server.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "express-http-proxy": "^2.1.2",
+    "express-proxy-middleware": "^1.0.8",
+    "nodemon": "^3.1.11"
+  }
+}

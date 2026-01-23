@@ -1,7 +1,10 @@
 import express from "express"
 import expressProxy from "express-http-proxy"
+import cors from "cors"
 
 const app = express()
+
+app.use(cors())
 
 app.use('/api/auth', expressProxy('http://localhost:8001'))
 app.use('/api/project', expressProxy('http://localhost:8002'))

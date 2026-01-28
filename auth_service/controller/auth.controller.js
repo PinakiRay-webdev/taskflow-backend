@@ -94,6 +94,14 @@ export const logout = async (req, res) => {
   }
 };
 
+export const displayAllUser = async(req,res) =>{
+  try {
+    const response = await AUTHDB.find()
+    res.status(200).send({status: 'success', response})
+  } catch (error) {
+    res.status(400).send({status: 'error', message: error.message})
+  }
+}
 
 export const viewProfile = (req,res) =>{
   try {
